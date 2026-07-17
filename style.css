@@ -1,0 +1,61 @@
+/* style.css
+   Lightweight custom styling for the AI Resume Analyzer Streamlit app.
+   Focused on clean spacing, readable typography, and a subtle,
+   professional color palette. Streamlit's default theming handles
+   responsiveness, so we only layer small refinements on top.
+*/
+
+/* Page container spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Titles */
+h1 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+h2, h3 {
+    font-weight: 600;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    border-right: 1px solid #ececec;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: #fafafa;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+}
+
+/* Skill "chips" rendered as inline code */
+code {
+    background-color: #eef6ff;
+    color: #1a5fb4;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.85rem;
+}
+
+/* Text areas / file uploader */
+textarea, div[data-testid="stFileUploaderDropzone"] {
+    border-radius: 10px !important;
+}
+
+/* Expander headers */
+details summary {
+    font-weight: 600;
+}
